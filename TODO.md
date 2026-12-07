@@ -25,13 +25,14 @@
 
 ## M2 — Establish baselines
 
-- [ ] Implement last-value and rolling-average predictors.
-- [ ] Train simple linear and tree-based baselines.
-- [ ] Evaluate by held-out session and scenario; record errors and failure cases.
+- [x] Complete the first formal v2 baseline and Ridge-regression comparison on D1–D4; record results and limits in [the evaluation report](docs/formal-v2-model-evaluation.md).
+- [ ] Complete remaining last-value, rolling-average, and tree-based baselines on development data only; do not use the already-inspected D4 outcomes to select them.
+- [ ] Expand error analysis by independent session and scenario; document failure cases.
+- [ ] Before claiming a newly selected model generalizes, collect a new independent held-out set under a predeclared protocol.
 
 ## M3 — Train a small neural model
 
-- [ ] Implement a PyTorch MLP and reproducible training pipeline.
+- [ ] After freezing a new held-out plan, implement a PyTorch MLP and reproducible training pipeline.
 - [ ] Save model configuration, feature schema, normalization parameters, and weights.
 - [ ] Compare with baselines on the same held-out sessions.
 
